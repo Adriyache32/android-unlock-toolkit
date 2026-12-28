@@ -1,4 +1,6 @@
-# rootkit-pro v2.1 🛡️
+# Android Unlock Toolkit v2.1 🛡️
+> Antes se llamaba **rootkit-pro**. Los enlaces antiguos de GitHub redirigen aquí; si tienes un clon local, actualízalo con `git remote set-url origin <nueva URL>`.
+
 
 > **Universal Phone Root / Unlock Tool** para **Linux** y **Windows**. ADB/Fastboot, análisis de riesgo, backup, botón de pánico. UI GitHub Dark.
 
@@ -9,6 +11,8 @@
 - Anula la **garantía** del fabricante
 - Puede dejar el dispositivo inutilizable (brick)
 - **Úsalo bajo tu propia responsabilidad**
+- Funciones como el bypass de FRP solo son legales en equipos de tu propiedad. No lo uses en teléfonos ajenos, perdidos o robados.
+- Proyecto independiente: no está afiliado a Xiaomi, Google, Samsung, Motorola, OnePlus ni Nothing.
 
 ## ✨ Funciones
 
@@ -27,7 +31,7 @@
 
 ```bash
 # Linux
-git clone https://github.com/Adriyache32/rootkit-pro.git
+git clone https://github.com/Adriyache32/android-unlock-toolkit.git
 cd rootkit-pro
 chmod +x launcher.sh
 ./launcher.sh
@@ -36,7 +40,7 @@ chmod +x launcher.sh
 # Ejecuta backend/rootkit-pro.exe o usa portable/rootkit-pro.bat
 
 # Docker
-docker run -d -p 20229:20229 --privileged -v /dev/bus/usb:/dev/bus/usb adriyache32/rootkit-pro
+docker run -d -p 20229:20229 --privileged -v /dev/bus/usb:/dev/bus/usb adriyache32/android-unlock-toolkit
 ```
 
 ## 📸 Demo

@@ -1,7 +1,7 @@
 # Contribuir a rootkit-pro
 ## Dev
 ```bash
-git clone https://github.com/Adriyache32/rootkit-pro.git
+git clone https://github.com/Adriyache32/android-unlock-toolkit.git
 cd rootkit-pro
 ./launcher.sh
 ```
